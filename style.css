@@ -1,0 +1,121 @@
+body{
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+section{
+    display: flex;
+    gap: 100px;
+}
+.allPage{
+    width: 320px;
+    height: 100vh;
+    text-align: center;
+    overflow-y:auto;
+    overflow-x:hidden ;
+    scrollbar-width: none;
+    
+}
+.allPage div{
+    width: 160px;
+    height: 240px;
+    border: 3px solid black;
+    margin:auto;
+    transition: 1s;
+    margin-top: 20px;
+    opacity: 0.4;
+}
+.allPage div.active{
+    opacity: 1;
+    transform: scale(1);
+    box-shadow:5px 10px 20px black;
+    z-index:5;
+}
+
+img{
+    width: 160px;
+    height: 240px;
+}
+.p{
+    text-align: center;  
+}
+.showImage{
+    display: flex;
+    gap: 5px;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+.img{
+    height: 540px;
+    width: 304px;
+    border: 5px solid black;
+    position: relative;
+    overflow: hidden;
+    
+}
+.slide{
+    height: 540px;
+    width: 304px;
+    transition: 1s;
+    position: absolute;
+}
+.slide img{
+    height: 540px;
+    width: 304px;
+}
+
+.sign{
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.bull{
+    font-size: 45px;
+    opacity: 0.5;
+    text-align: center;
+    color: black;
+}
+
+/* text controle */
+
+.edite{
+    height: 500px;
+    width: 600px;
+    border: 1px solid black;
+    margin-top: 90px;
+}
+h4{
+    text-align: center;
+}
+
+.edite button,
+.edite select,
+.edite inpute{
+    margin: 5px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+.text-box{
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    /* cursor: move;   */
+    background: transparent;
+    color: black;
+    font-size: 20px;
+    padding: 5px;
+    /* border: 1px dashed #ccc; */
+     /* min-width: 60px;
+    max-height: 25px;  */
+    resize: both;
+    /* overflow: hidden;   */
+    white-space: pre-wrap; 
+
+ 
+}
+.active.text{
+    border: 2px solid blue;
+}

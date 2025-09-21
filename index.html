@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section>
+        <div class="p">
+            <p>All Pages</p>
+            <div class="allPage">
+                <div class="sideImage">
+                    <img src="image/img1.jpg" alt="">
+                </div>
+                <div class="sideImage">
+                    <img src="image/img2.jpg" alt="">
+                </div>
+                <div class="sideImage">
+                    <img src="image/img3.jpg" alt="">
+                </div>
+                <div class="sideImage">
+                    <img src="image/img4.jpg" alt="">
+                </div>
+                <div class="sideImage">
+                    <img src="image/img5.jpg" alt="">
+                </div>
+            </div>
+        </div>
+
+        <div class="showImage">
+            <div class="sign" onclick="goPrev()">&lt;</div>
+            <div>
+                <div class="img">
+                    <div class="slide">
+                        <img  src="image/img1.jpg" alt="">
+                    </div>
+                    
+                    <div class="slide" >
+                        <img src="image/img2.jpg" alt="">
+                    </div>
+                    <div  class="slide">
+                        <img src="image/img3.jpg" alt="">
+                    </div>
+                    <div class="slide">
+                        <img  src="image/img4.jpg" alt="">
+                    </div>
+                    <div class="slide" >
+                        <img src="image/img5.jpg" alt="">
+                    </div>
+                </div>
+                <div class="bull">
+                    <span class="bullete">&bull;</span>
+                    <span class="bullete">&bull;</span>
+                    <span class="bullete">&bull;</span>
+                    <span class="bullete">&bull;</span>
+                    <span class="bullete">&bull;</span>
+                </div>
+
+            </div>
+            
+            <div class="sign" onclick="goNext()">&gt;</div>
+        </div>
+
+        <!-- text editor -->
+
+        <div class="edite">
+            <h4>Text Editor</h4>
+            <button onclick="addText()">+ Add Text</button>
+            <button onclick="makeBold()">B</button>
+            <button onclick="makeItalic()">I</button>
+            <button onclick="makeUnderline()">U</button>
+            <button onclick="makeStrike()">S</button>
+            <button onclick="incFont()">A+</button>
+            <button onclick="decFont()">A-</button>
+
+            <select onchange="changFont(this.value)">
+                <option value="Arial">Arial</option>
+                <option value="Times News Roman">Times News Roman</option>
+                <option value="Pacifico">Pacifico</option>
+                <option value="Courier">Courier</option>
+                <option value="Verdana">Verdana</option>
+            </select>
+            <span>Font-Color</span>
+            <input type="color" onchange="changeColor(this.value)">
+            <span>Bg-Color</span>
+            <input type="color" onchange="changBg(this.value)">
+
+            <button onclick="alignLeft()">&#8592; Left</button>
+            <button onclick="alignCenter()">&#8596; Center</button>
+            <button onclick="alignRight()">&#8594; Right</button>
+            <button onclick="toggleShadow()">&#x2591; Shadow</button>
+
+            <button onclick="deleteText()">&#128465; Delete</button>
+            
+        </div>
+    </section>
+
+    <script type="text/javascript" src="script.js"></script>
+</body>
+
+</html>
